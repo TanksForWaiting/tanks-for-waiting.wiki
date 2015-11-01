@@ -18,7 +18,9 @@
 ###Back End:
    Research websockets. Figure out how to get 2 players in one game. (NOT DOING, JUST LEARNING)
 
-   Serve maps
+   Serve maps.
+
+   Putting a player into a game.
 ##Iteration 2: -MVP
 ###Overview:
    Physics
