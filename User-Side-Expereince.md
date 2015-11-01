@@ -35,5 +35,7 @@
       ii. music que
 
 Steps 1-2 take place in the back end
+
 Steps 3-5 take place on the front end
+
 Step 6 is a mix
