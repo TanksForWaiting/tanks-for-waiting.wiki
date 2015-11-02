@@ -24,3 +24,16 @@ heroku local:run tanks_api/manage.py collectstatic
 **Spawn**
 * position = CommaSepIntField (int,int)
 * ForeignKey(Map, related_name=spawns
+
+```
++--------+
+|        |
+|        |
+|        |
+|        |
+|        |
+|        |
+|        |
+|        |
++--------+
+```
