@@ -45,7 +45,7 @@ A player will get to play before seeing other players so they can learn at their
 
 A player’s score can be reset when they are killed so that players can aim for a high score.
 
-A player can earn points by destroying other players because competition is fun.
+#### A player can earn points by destroying other players because competition is fun.
 
 A player can earn points by destroying targets to present gameplay options to the player.
 
