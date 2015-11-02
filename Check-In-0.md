@@ -1,18 +1,12 @@
 ###Showing:
 
-Wiki
+* Wiki
+  * Iterations
+  * User Stories
+  * User Experience (Wireframes)
+* Issues
+* Shaved Yak
+* Firebase Deployment
+* Space Invader
 
- Iterations
-
- User Stories
-
- User Side Experience
-
-Issues
-
-Shaved Yak
-
-Firebase Deployment
-
-Space Invader
- 
+> Make these links to the appropriate places, please. -- @al-the-x
