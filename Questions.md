@@ -6,3 +6,4 @@
 * Do we need to develop a queueing engine/system?
 * How can you make a server side call to a client?
 * Embeding Javascript in a django app.  Staticfiles and Gulp.
+* Is Apache 2.0 right for us?
