@@ -2,7 +2,7 @@
 
 * Wiki
   * Iterations
-  * User Stories
+  * [User Stories](User-Stories)
   * User Experience (Wireframes)
 * Issues
 * Shaved Yak
