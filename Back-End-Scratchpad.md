@@ -26,14 +26,14 @@ heroku local:run tanks_api/manage.py collectstatic
 * ForeignKey(Map, related_name=spawns
 
 ```
-+--------+
-|        |
-|        |
-|        |
-|        |
-|        |
-|        |
-|        |
-|        |
-+--------+
++----------------+
+|P |            P|
+|  +---+ T       |
+|      +--+      |
+|     T          |
+|                |
+|         T      |
+|                |
+|P              P|
++----------------+
 ```
