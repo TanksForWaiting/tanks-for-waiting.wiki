@@ -1,5 +1,5 @@
 Back End Scratchpad
-*Will's back end notebook; models are included here
+* Will's back end notebook; models are included here
 
 Check In 0
 *List of items we plan to present in our checkin
