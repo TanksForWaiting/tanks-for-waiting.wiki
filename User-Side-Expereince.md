@@ -26,7 +26,7 @@
 
    g. user is respawned after being destroyed 
 
-6. User is removed from the game because they’re service representative is ready
+6. User is removed from the game because their service representative is ready
 
    a. Transitions
 
