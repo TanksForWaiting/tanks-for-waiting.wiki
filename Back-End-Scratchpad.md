@@ -8,7 +8,7 @@ to collect static (static files must be in a static folder in the project)
 
 heroku local:run tanks_api/manage.py collectstatic
 
-### Model ideas
+### OLD Model ideas
 
 **Map**
 * Width = integer (px)
@@ -37,3 +37,13 @@ heroku local:run tanks_api/manage.py collectstatic
 |P              P|
 +----------------+
 ```
+
+### NEW model ideas:
+
+**Player**
+* id = alphanum hash(pk=True)
+
+**Game**
+* session_id = alphanum hash(pk=True)
+
+ 
