@@ -1,14 +1,35 @@
-###Terminology.
-USER: A person on the website who is waiting for support.
-PLAYER: A person who opts into the game.
-###XL
-A visitor can play a game so that they stay entertained while in a queue
-###L
-A player can fire their cannon so they can hit other objects (targets/players).
+### Terminology (Roles+?)
 
-A player will be ousted from the game when a service representative is ready to help.
+* Visitor -- someone waiting for support (but not necessarily a Player yet)
+* Player -- someone who has opted into a Game
 
-A player can earn points so that they feel rewarded for their efforts.
+* Game -- ???
+
+### EPIC
+
+**Visitors** can play a **Game** so that they stay entertained while in a **Queue**.
+
+* What game to they play?
+* How long does it take?
+* Do I need any information from them?
+* Who is managing the Queue? 
+* How do I know when they are next in the Queue?
+
+### L
+
+#### **Players** can fire a **Bullet** so they can hit **Targets** or other **Players** (split into two?)
+
+#### A player will be ousted from the game when a service representative is ready to help.
+
+#### (L) **Players** can earn points so that they feel rewarded for their efforts.
+
+* How do I earn points? What gives me points?
+* Can I lose points?
+
+##### Related Stories:
+
+* **Players** can earn points by shooting things... (FILL_ME_IN)
+
 ###M
 A player can’t drive through walls so they stay on the map.
 
