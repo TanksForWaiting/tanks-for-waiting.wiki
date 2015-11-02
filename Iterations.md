@@ -37,7 +37,6 @@
 
    Targets
 
-   WBN: Addition of second tank player
 ###Back End:
    Actually do websockets.
 
@@ -61,6 +60,15 @@
 
    Points for bonus objectives.(targets)
 
+###Back End:
+   Feed Users into game
+
+   Extract Users out of game.
+
+##Iteration 3: -Overflow
+###Overview:
+   Extra features (mostly frontend) that would be nice to include given time
+###Front End:
    WBN: radial movement.
 
    WBN: Smooth exit from game.
@@ -76,9 +84,3 @@
    WBN: 4 player multiplayer.
 
    WBSN: Sound effects.
-
-   WBN: 3d models.
-###Back End:
-   Feed Users into game
-
-   Extract Users out of game.
