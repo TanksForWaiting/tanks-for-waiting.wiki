@@ -28,7 +28,8 @@
 
 ##### Related Stories:
 
-* **Players** can earn points by shooting things... (FILL_ME_IN)
+* [**Players** can earn points by shooting other **Players**](#a-player-can-earn-points-by-destroying-other-players-because-competition-is-fun) 
+* (FILL_ME_IN)
 
 ###M
 A player can’t drive through walls so they stay on the map.
