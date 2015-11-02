@@ -10,7 +10,7 @@
 
 4. Tutorial Screen (interactive/hit the target to start)
 
-5. User joins game (4 other players)
+5. User joins game (3 other players)
 
    a. shoot at each other
 
