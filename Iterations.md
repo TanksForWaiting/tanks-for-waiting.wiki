@@ -84,3 +84,5 @@
    WBN: 4 player multiplayer.
 
    WBSN: Sound effects.
+
+   WBN: Arcade Cabinet look using html/csss
