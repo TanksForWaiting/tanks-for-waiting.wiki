@@ -55,4 +55,17 @@ I will create a player and assign hash id to that player.
 I will assign the player to a game.
 I will return the player
 I will then send a back-channel request to the firebase restAPI with the player info.
+
+Thoughts on running games.
+A player will come to a site.
+That site will have an embedded ref to our firebase JS and canvas.
+That player will be able to move on their screen
+Every time they move it will WRITE their current center(position) to a firebase database
+Several players (but not all!) will be WRITEing to the same database.
+
+Questions:
+How do we set the database a player or group is listening/writing to?
+How can we use the game IDs (and player IDs) to set a database for a person or group?
+How can we use player IDs to set what object each player has?
+
  
