@@ -63,6 +63,10 @@ That player will be able to move on their screen
 Every time they move it will WRITE their current center(position) to a firebase database
 Several players (but not all!) will be WRITEing to the same database.
 
+Thoughts on instancing:
+Create var ref =  new Firebase(ourfirebaseurl.com/game/game_id)
+Read and write from that database.
+
 Questions:
 How do we set the database a player or group is listening/writing to?
 How can we use the game IDs (and player IDs) to set a database for a person or group?
