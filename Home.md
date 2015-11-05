@@ -19,3 +19,5 @@
 [User Stories](https://github.com/TanksForWaiting/tanks-for-waiting/wiki/User-Stories)
 * All our sized userstories
 
+[Iteration 2 Discussion and MVP Rewrite](https://github.com/TanksForWaiting/tanks-for-waiting/wiki/Iteration-2-Discussion-and-MVP-Rewrite)
+* Discussion notes after check in 1 with David
