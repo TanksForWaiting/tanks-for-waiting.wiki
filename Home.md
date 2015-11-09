@@ -1,3 +1,6 @@
+[API Endpoints](https://github.com/TanksForWaiting/tanks-for-waiting/wiki/API-Endpoints)
+* A list of API endpoints for ease of access.
+
 [Back End Scratchpad](https://github.com/TanksForWaiting/tanks-for-waiting/wiki/Back-End-Scratchpad)
 * Will's back end notebook; models are included here
 
