@@ -2,7 +2,7 @@
 
 * POST https://cryptic-citadel-5628.herokuapp.com/players/
     * Get a new player ID
-* Delete https://cryptic-citadel-5628.herokuapp.com/players/player_id
+* DELETE https://cryptic-citadel-5628.herokuapp.com/players/player_id
     * Deletes a player from the database.
 * POST https://cryptic-citadel-5628.herokuapp.com/games/   data = {"player_id": "HASH"}
     * Put the player in a game in HEROKU.
