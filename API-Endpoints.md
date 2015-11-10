@@ -2,6 +2,8 @@
 
 * POST https://cryptic-citadel-5628.herokuapp.com/players/
     * Get a new player ID
+* Delete https://cryptic-citadel-5628.herokuapp.com/players/player_id
+    * Deletes a player from the database.
 * POST https://cryptic-citadel-5628.herokuapp.com/games/   data = {"player_id": "HASH"}
     * Put the player in a game in HEROKU.
     * Put the player in a game in FIREBASE
@@ -10,7 +12,7 @@
 * POST https://cryptic-citadel-5628.herokuapp.com/games/game_id/targets/
    * Puts a new target in the game provided in HEROKU
    * Puts a new target in the game provided in FIREBASE
-* DELETE https://cryptic-citadel-5628.herokuapp.com/games/game_id/targets/target_id/  data = {"player_id":"HASH"}
+* DELETE https://cryptic-citadel-5628.herokuapp.com/games/game_id/targets/target_id/  data:Player_ID
    * Checks to see if the player in firebase is near where the target was.
    * If yes
       * Deletes the target in HEROKU
@@ -19,9 +21,13 @@
       * Updates the player in firebase with the new score.
       * Adds a new target to the game in HEROKU
       * Adds a new target to the game in FIREBASE
+      * Returns "Player"
    * If no
-      * returns "nope".  Can be changed later.
-
+      * Deletes the target in HEROKU
+      * Deletes the target in Firebase
+      * Adds a new target to the game in HEROKU
+      * Adds a new target to the game in FIREBASE
+      * Returns status=403
 #FIREBASE API ENDPOINTS
 
 ### Base URL https://tanks-for-waiting.firebaseio.com/
